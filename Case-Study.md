@@ -1,0 +1,92 @@
+## **Case Study**
+1.Need Statement:**"Sorting Machine"**
+
+2.Designers: **Neha Chaudhary,Mathew Peters,Komal,Kunal Rajput**
+
+3.Clients: ** Sushma**
+
+4.Users: **Public**
+
+
+
+|Questions such as               |   This question helps the designer to |
+|---------------------------------|---------------------------------------|
+|1. Should the machine work automatically or manually? |                                                                                             |
+|2. What kind of object should the machine sort?  |                         |                     
+ |3. How friendly is the machine?     |  **Client Problems**             |                                                               
+|4. What should be the cost of machine?         |                                      |
+|5. Do you need a machine which is portable?|                                          
+|1.What should be the maximum dimension of object to be sorted?|     **Identify Constraints**      |
+|1. Should it give buzzer, if weight of the object exceeds the limit?   |                                                 |
+|2. How many different types of size the machine should sort? |        **Establish Functions**                             |
+|3. In how much time it should sort object?|                                            |
+                                                                          
+Brainstorming and basic literature survey helps the design team to understand the problem and helps to arrive at defining problem statement.
+
+Following was the information obtained through basic research an customer interaction.
+
+|    Observation and from Lit.Survey       |          Requirements             |
+|------------------------------------------|-----------------------------------|
+|1.Based on the cost of competing machines in the market. |Cost of the machine should lie between **Rs 3000 to Rs 3500**.|
+|2. Based on the weight of the machine so that it can be easily carried.|Weight of the machine should not exceed 2kgs.|
+ |3. Competing machines are difficult for women operators. | The machine should be user-friendly and easily operable. |                                                                                                        
+|4. Based on the mode of operation of competing machines, they are either completely manual or semi-automatic.|The machine should be completely automatic.|                                                                                          
+
+**1.1 List of design objectives**
+
+a. The machine should be made safe for the users.
+
+c. The machine should be easy to operate.
+
+d. The machine should not b any mixing. 
+
+e. Power Consumption should less.
+
+
+**1.2 Prioritize the identified design objectives**
+
+Priority among various objectives is set through a technique called Pair-wise Comparison Chart(PCC)
+
+|   Goals  |  Safety  |  Cost efficient |  Sorting |  User friendly  |  Score  |
+|----------|----------|-----------------|--------------|-----------------|---------|         
+|Safety    |     ****   |       1         |      0       |        1        |    2    |
+|Cost efficient|   0   |       ****       |      1       |        0          |  1        |
+|Sorting|       1    |       0          |   ****     |        0        |    1     |
+|User friendly|    0   |        0         |      1         |    ****      |     1    |
+
+Goals can be ranked in order of decreasing value of importance and hence it is safety, cost-efficient, and user-friendly.
+
+Based on the information gathered through interaction with the client, initial survey and completing phase 1.1 the problem statement is formulated as follows.
+
+**Problem Definition 1:** **"Design a sorting machine which should sort object on the basis of size and colour it should be safe, and user-friendly."**
+
+
+**1.3 Identify constraints**
+
+1. Cost of the machine should range between Rs.3000 to Rs. 3500.
+
+2. The machine should not exceed 2kgs.
+
+3. The machine should be able to sort at least a box of 4cmx4cmx4cm.
+
+4.The machine should work at least for 3 hours in one go. 
+
+**Revised Problem definition 2:** **"Design a sorting machine which should sort object on the basis of size and colour and it should be safe to use."Cost of the machine should range between Rs.3000 to Rs.3500 and weight of the machine should be not more than 2kgs.it should work continuously for 3 hrs. It should be able to sort box of size 4cmx4cmx4cm ."**
+
+**1.4 Establish functions**
+
+A specific action that a designed device or system is expected to do(perform).Functions should consider 'what' the product does(the problem) and not 'how' it does it(solution).
+
+A function involves the following two components.
+
+* An action verb
+
+* A noun representing the object on which the action verb takes place.
+
+Consider box of some dimension example
+
+1. The machine should **perform** sorting on the basis of size and colour.
+
+2. It should **indicate** the process of completion.
+
+**Revised problem definition 3:** "Design a sorting machine which should sort object on the basis of size and it  should be safe to use. "Cost of the machine should range between Rs.3000 to Rs.3500 and weight of the machine should not exceed 2kgs. It should be able to sort box of size 4cmx4cmx4cm.it should work continuously for 3 hrs.It should indicate the process of completion and it should sort according to dimensions."**
