@@ -9,16 +9,17 @@
 
 
 
-|Questions such as               |   This question helps the designer to |
-|---------------------------------|---------------------------------------|
+|Questions such as               |   This question helps the designer to |     |
+|---------------------------------|---------------------------------------|------|
 |1. Should the machine work automatically or manually? |Automatic                                                                                         |
-|2. What kind of object should the machine sort?  |Cube Boxes of different sizes and colors                         |                                                                                  
+|2. What kind of object should the machine sort?  |Cube Boxes of different sizes and colors|**Clients problem**                         |                                                                                  
 |3. Do you need a machine which is portable?|  yes                                        
 |1.What should be the maximum dimension of object to be sorted?|4cmx4cmx4cm|
-|2. What should be the cost of machine?|3000 to 3500                                      |
-|3. What should be the weight of the object to be sorted?|2kg                                       |
+|2. What should be the cost of machine?|3000 to 3500  |**Identify constraints** |
+|3. What should be the weight of the machine which will sort the objects?|2kg                                       |
+|4. what should be the weight of the object to be sorted?|50 grams |
 |1. Should the machine alert,if the weight of the object exceeds the limit?|     Yes                                            |
-|2. How many different types of size the machine should sort? |       large and small                            |
+|2. How many different types of size the machine should sort? |       large and small                            |**Establish functions**|
 |3. In how much time it should sort object?|1 minute                                            |
                                                                           
 Brainstorming and basic literature survey helps the design team to understand the problem and helps to arrive at defining problem statement.
