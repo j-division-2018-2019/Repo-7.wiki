@@ -35,13 +35,13 @@ Following was the information obtained through basic research an customer intera
 
 **1.1 List of design objectives**
 
-a. The machine should be made safe for the users.
+a. The machine should be able to sort objects.
+
+b. The machine should sort the objects based on size and color.
 
 c. The machine should be easy to operate.
 
-d. The machine should not b any mixing. 
-
-e. Power Consumption should less.
+d. The machine should work continuously for 3 hours.
 
 
 **1.2 Prioritize the identified design objectives**
@@ -90,4 +90,4 @@ Consider box of some dimension example
 
 2. It should **indicate** the process of completion.
 
-**Revised problem definition 3:** "**Design a sorting machine which should sort object on the basis of size and it  should be safe to use. "Cost of the machine should range between Rs.3000 to Rs.3500 and weight of the machine should not exceed 2kgs. It should be able to sort box of size 4cmx4cmx4cm.it should work continuously for 3 hrs.It should indicate the process of completion and it should sort according to dimensions**."**
+**Revised problem definition 3:** "**Design a sorting machine which should sort object on the basis of size and it  should be safe to use. "Cost of the machine should range between Rs.3000 to Rs.3500 and weight of the machine should not exceed 2kgs. It should be able to sort box of size 4cmx4cmx4cm.It should work continuously for 3 hrs.It should indicate the process of completion and it should sort according to dimensions**."**
