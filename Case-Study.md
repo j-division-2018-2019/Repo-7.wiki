@@ -11,16 +11,15 @@
 
 |Questions such as               |   This question helps the designer to |
 |---------------------------------|---------------------------------------|
-|1. Should the machine work automatically or manually? |                                                                                             |
-|2. What kind of object should the machine sort?  |                         |                     
-|3. How friendly is the machine?     |  **Client Problems**             |                                                               
-|4. Do you need a machine which is portable?|                                          
-|1.What should be the maximum dimension of object to be sorted?|     **Identify Constraints**      |
-|2. What should be the cost of machine?|                                      |
-|3. What should be the weight of the object to be sorted?|                                      |
-|1. Should the machine alert,if the weight of the object exceeds the limit?|                                                 |
-|2. How many different types of size the machine should sort? |        **Establish Functions**                             |
-|3. In how much time it should sort object?|                                            |
+|1. Should the machine work automatically or manually? |Automatic                                                                                         |
+|2. What kind of object should the machine sort?  |Cube Boxes of different sizes and colors                         |                                                                                  
+|3. Do you need a machine which is portable?|  yes                                        
+|1.What should be the maximum dimension of object to be sorted?|4cmx4cmx4cm|
+|2. What should be the cost of machine?|3000 to 3500                                      |
+|3. What should be the weight of the object to be sorted?|2kg                                       |
+|1. Should the machine alert,if the weight of the object exceeds the limit?|     Yes                                            |
+|2. How many different types of size the machine should sort? |       large and small                            |
+|3. In how much time it should sort object?|1 minute                                            |
                                                                           
 Brainstorming and basic literature survey helps the design team to understand the problem and helps to arrive at defining problem statement.
 
