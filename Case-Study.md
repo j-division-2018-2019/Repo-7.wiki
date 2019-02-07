@@ -13,11 +13,12 @@
 |---------------------------------|---------------------------------------|
 |1. Should the machine work automatically or manually? |                                                                                             |
 |2. What kind of object should the machine sort?  |                         |                     
- |3. How friendly is the machine?     |  **Client Problems**             |                                                               
-|4. What should be the cost of machine?         |                                      |
-|5. Do you need a machine which is portable?|                                          
+|3. How friendly is the machine?     |  **Client Problems**             |                                                               
+|4. Do you need a machine which is portable?|                                          
 |1.What should be the maximum dimension of object to be sorted?|     **Identify Constraints**      |
-|1. Should it give buzzer, if weight of the object exceeds the limit?   |                                                 |
+|2. What should be the cost of machine?|                                      |
+|3. What should be the weight of the object to be sorted?|                                      |
+|1. Should the machine alert,if the weight of the object exceeds the limit?|                                                 |
 |2. How many different types of size the machine should sort? |        **Establish Functions**                             |
 |3. In how much time it should sort object?|                                            |
                                                                           
