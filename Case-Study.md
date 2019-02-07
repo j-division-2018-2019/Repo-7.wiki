@@ -1,7 +1,7 @@
 ## **Case Study**
 1.Need Statement:**"Sorting Machine"**
 
-2.Designers: **Neha Chaudhary,Mathew Peters,Komal,Kunal Rajput**
+2.Designers: **Neha Chaudhary,Mathew Peters,Komal A L,Kunal Rajput**
 
 3.Clients: ** Sushma**
 
