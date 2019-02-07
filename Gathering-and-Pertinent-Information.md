@@ -106,6 +106,19 @@ Commonly called”Motor Mounts”, these mechanical design elements connect to t
 
 <p align="center">Fig.10 Motor Clamps [12]
 
+### 6.   Conveyor Belt
+A conveyor belt is the carrying medium of a belt conveyor system (often shortened to belt conveyor). A belt conveyor system is one of many types of conveyor systems. A belt conveyor system consists of two or more pulleys (sometimes referred to as drums), with an endless loop of carrying medium—the conveyor belt—that rotates about them. One or both of the pulleys are powered, moving the belt and the material on the belt forward. The powered pulley is called the drive pulley while the unpowered pulley is called the idler pulley.
+<p align="center"><img src="https://www.bizvibe.com/blog/wp-content/uploads/2018/03/Conveyor-Belt-Manufactruers-in-India.jpg">
+
+<p align="center">Fig.11 Conveyor Belt [13]
+
+### 7.   Bread Board
+A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate.
+<p align="center"><img src="https://core-electronics.com.au/media/catalog/product/cache/1/image/650x650/fe1bcd18654db18f328c2faaaf3c690a/t/-/t-043-1_11.png">
+
+<p align="center">Fig.12 Bread Board [14]
+ 
+
 
 
 
@@ -186,5 +199,10 @@ https://www.google.com/search?biw=1536&bih=754&tbm=isch&sa=1&ei=9zVbXPDNFsGBvwS-
 https://www.google.com/search?biw=1536&bih=754&tbm=isch&sa=1&ei=gq5bXJGsNsa2rQHV6r6IBA&q=servo+motor&oq=servo+motor&gs_l=img.3..35i39j0i67j0l2j0i67j0l3j0i67j0.94112.97059..97401...0.0..3.226.2198.1j12j2......1....1..gws-wiz-img.....0.1wVT25w15E4 [11]
 
 https://www.google.com/search?biw=1536&bih=754&tbm=isch&sa=1&ei=Ya5bXJjQI4uo9QOrwKDICQ&q=motor+clamps&oq=motor+clamps&gs_l=img.3..0j0i7i30.26999.30413..31020...0.0..0.182.1615.3j11......1....1..gws-wiz-img.......35i39._Azqp9VLYPc#imgrc=YAt2_QY7r_S-OM: [12]
+
+https://www.google.com/search?q=conveyor+belt&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiypJjn-qjgAhUK4o8KHalMD-IQ_AUIDigB&biw=1536&bih=754#imgrc=Ht2fDZJB5oP0EM: [13]
+
+https://www.google.com/search?q=bread+board&source=lnms&tbm=isch&sa=X&ved=0ahUKEwi37ofC_ajgAhUCb30KHeayA9QQ_AUIDigB&biw=1536&bih=754#imgrc=DYL4Vwz4YUaZaM: [14]
+
 
 
