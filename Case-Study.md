@@ -28,7 +28,7 @@ Following was the information obtained through basic research an customer intera
 
 |    Observation and from Lit.Survey       |          Requirements             |
 |------------------------------------------|-----------------------------------|
-|1.Based on the cost of competing machines in the market. |Cost of the machine should lie between **Rs 3000 to Rs 3500**.|
+|1. Based on the cost of competing machines in the market. |Cost of the machine should lie between **Rs 3000 to Rs 3500**.|
 |2. Based on the weight of the machine so that it can be easily carried.|Weight of the machine should not exceed 2kgs.|
 |3. Competing machines are difficult for women operators. | The machine should be user-friendly and easily operable. |                                                                                                        
 |4. Based on the mode of operation of competing machines, they are either completely manual or semi-automatic.|The machine should be completely automatic.|                                                                                          
@@ -70,7 +70,7 @@ Based on the information gathered through interaction with the client, initial s
 
 3. The machine should be able to sort a box of 4cmx4cmx4cm.
 
-4.The machine should work at least for 3 hours in one go. 
+4. The machine should work at least for 3 hours in one go. 
 
 **Revised Problem definition 2:** **"Design a sorting machine which should sort an object on the basis of size and colour and it should be safe to use."Cost of the machine should range between Rs.3000 to Rs.3500 and weight of the machine should be not more than 2kgs.it should work continuously for 3 hrs. It should be able to sort box of size 4cmx4cmx4cm ."**
 
