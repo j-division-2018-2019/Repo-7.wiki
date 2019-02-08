@@ -47,11 +47,11 @@ d. The machine should work continuously for 3 hours.
 
 Priority among various objectives is set through a technique called Pair-wise Comparison Chart(PCC)
 
-|   Goals  |  Safety  |  Cost efficient |  Sorting |  User friendly  |  Score  |
+|   Goals  |  Sorting  |  Cost efficient | Safety  |  User friendly  |  Score  |
 |----------|----------|-----------------|--------------|-----------------|---------|         
-|Safety    |     ****   |       1         |      0       |        1        |    2    |
+|Sorting    |     ****   |       1         |      0       |        1        |    2    |
 |Cost efficient|   0   |       ****       |      1       |        0          |  1        |
-|Sorting|       1    |       0          |   ****     |        0        |    1     |
+|Safety|       1    |       0          |   ****     |        0        |    1     |
 |User friendly|    0   |        0         |      1         |    ****      |     1    |
 
 Goals can be ranked in order of decreasing value of importance and hence it is safety, cost-efficient, and user-friendly.
