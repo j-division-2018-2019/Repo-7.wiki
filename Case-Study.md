@@ -83,7 +83,7 @@ A function involves the following two components.
 
 * A noun representing the object on which the action verb takes place.
 
-Consider box of some dimension example
+Consider box of some dimension example a box of dimension 3cmx3cmx3cm.
 
 1. The machine should **perform** sorting on the basis of size and colour.
 
