@@ -20,7 +20,7 @@
 |4. What should be the weight of the object to be sorted?|50 grams |
 |1. Should the machine alert,if the weight of the object exceeds the limit?|     Yes                                            |
 |2. How many different types of size the machine should sort? |       large and small                            |**Establish functions**|
-|3. In how much time it should sort object?|1 minute                                            |
+|3. In how much time machine should sort object?|1 minute                                            |
                                                                           
 Brainstorming and basic literature survey helps the design team to understand the problem and helps to arrive at defining problem statement.
 
