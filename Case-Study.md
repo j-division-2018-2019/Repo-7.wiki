@@ -14,7 +14,7 @@
 |1. Should the machine work automatically or manually? |Automatic                                                                                         |
 |2. What kind of object should the machine sort?  |Cube Boxes of different sizes and colors|**Clients problem**                         |                                                                                  
 |3. Do you need a machine which is portable?|  yes                                        
-|1. What should be the maximum dimension of object to be sorted?|4cmx4cmx4cm|
+|1. What should be the dimension of object to be sorted?|4cmx4cmx4cm|
 |2. What should be the cost of machine?|3000 to 3500  |**Identify constraints** |
 |3. What should be the weight of the machine which will sort the objects?|2kg                                       |
 |4. What should be the weight of the object to be sorted?|50 grams |
