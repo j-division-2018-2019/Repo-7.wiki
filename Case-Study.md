@@ -1,5 +1,5 @@
 ## **Case Study**
-1.Need Statement:**"Box Sorting Machine"**
+1.Need Statement:**"Chalk Sorting Machine"**
 
 2.Designers: **Neha Chaudhary,Mathew Peters,Komal A L,Kunal Rajput**
 
@@ -12,12 +12,12 @@
 |Questions such as               |   This question helps the designer to |     |
 |---------------------------------|---------------------------------------|------|
 |1. Should the machine work automatically or manually? |Automatic                                                                                         |
-|2. What kind of object should the machine sort?  |Cube Boxes of different sizes and colors|**Clients problem**                         |                                                                                  
+|2. What kind of object should the machine sort?  |Chalk of different sizes and colors|**Clients problem**                         |                                                                                  
 |3. Do you need a machine which is portable?|  yes                                        
-|1. What should be the dimension of object to be sorted?|3cmx3cmx3cm|
+|1. What should be the dimension of chalk to be sorted?|3mm Thick and 4 cm long|
 |2. What should be the cost of machine?|Rs 3000 to Rs 3500  |**Identify constraints** |
 |3. What should be the weight of the machine which will sort the objects?|2.5kg                                       |
-|4. What should be the maximum weight of the object to be sorted?|50 grams |
+|4. What should be the maximum weight of the object to be sorted?|20 grams |
 |1. Should the machine alert,if the weight of the object exceeds the limit?|     Yes                                            |
 |2. How many different types of size the machine should sort? |       large and small                            |**Establish functions**|
 |3. In how much time machine should sort object?|1 minute                                            |
@@ -34,9 +34,9 @@ Following was the information obtained through basic research an customer intera
 
 **1.1 List of design objectives**
 
-a. The machine should be able to sort objects.
+a. The machine should be able to sort chalk.
 
-b. The machine should sort the objects based on size and color.
+b. The machine should sort the chalk based on size and color.
 
 c. The machine should be easy to operate.
 
@@ -58,7 +58,7 @@ Goals can be ranked in order of decreasing value of importance and hence it is s
 
 Based on the information gathered through interaction with the client, initial survey and completing phase 1.1 the problem statement is formulated as follows.
 
-**Problem Definition 1:** **"Design a box sorting machine which should sort the object on the basis of size and colour it should be safe, and user-friendly."**
+**Problem Definition 1:** **"Design a chalk sorting machine which should sort the chalk on the basis of size and colour it should be safe, and user-friendly."**
 
 
 **1.3 Identify constraints**
@@ -67,11 +67,11 @@ Based on the information gathered through interaction with the client, initial s
 
 2. The machine should not exceed 2.5kgs.
 
-3. The machine should be able to sort a box of minimum size 3cmx3cmx3cm.
+3. The machine should be able to sort chalk of minimum size 1mm(thickness) and 2cm long.
 
 4. The machine should work at least for 3 hours in one go. 
 
-**Revised Problem definition 2:** **"Design a box sorting machine which should sort an object on the basis of size and colour and it should be safe to use."Cost of the machine should range between Rs.3000 to Rs.3500 and weight of the machine should be not more than 2.5kgs.it should work continuously for 3 hrs. It should be able to sort box of minimum size 3cmx3cmx3cm ."**
+**Revised Problem definition 2:** **"Design a chalk sorting machine which should sort an chalk on the basis of size and colour and it should be safe to use."Cost of the machine should range between Rs.3000 to Rs.3500 and weight of the machine should be not more than 2.5kgs.it should work continuously for 3 hrs. It should be able to sort chalk of minimum size 1mm(Thickness) and 2cm long."**
 
 **1.4 Establish functions**
 
@@ -83,7 +83,7 @@ A function involves the following two components.
 
 * A noun representing the object on which the action verb takes place.
 
-Consider box of some dimension example a box of dimension 3cmx3cmx3cm.
+Consider box of some dimension example a chalk of dimension 1mm thickness and 2cm long.
 
 1. The machine should **perform** sorting on the basis of size and colour.
 
@@ -91,4 +91,4 @@ Consider box of some dimension example a box of dimension 3cmx3cmx3cm.
 
 3. It should sort object in **one minute**.
 
-**Revised problem definition 3:** "**Design a box sorting machine which should sort object on the basis of size,colour and it  should be safe to use. "Cost of the machine should range between Rs.3000 to Rs.3500 and weight of the machine should not exceed 2.5kgs. It should be able to sort box of minimum size 3cmx3cmx3cm.It should work continuously for 3 hrs.It should indicate the process of completion and it should sort according to dimensions**."**
+**Revised problem definition 3:** "**Design a chalk sorting machine which should sort chalk on the basis of size,colour and it  should be safe to use. "Cost of the machine should range between Rs.3000 to Rs.3500 and weight of the machine should not exceed 2.5kgs. It should be able to sort chalk of minimum size 1mm thickness and 2cm long.It should work continuously for 3 hrs.It should indicate the process of completion and it should sort according to dimensions**."**
