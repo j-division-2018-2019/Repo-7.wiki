@@ -3,7 +3,7 @@
 
 2.Designers: **Neha Chaudhary,Mathew Peters,Komal A L,Kunal Rajput**
 
-3.Clients: ** Sushma**
+3.Clients: **Sushma**
 
 4.Users: **Public**
 
