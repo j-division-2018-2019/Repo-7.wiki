@@ -58,7 +58,7 @@ Goals can be ranked in order of decreasing value of importance and hence it is s
 
 Based on the information gathered through interaction with the client, initial survey and completing phase 1.1 the problem statement is formulated as follows.
 
-**Problem Definition 1:** **"Design a sorting machine which should sort the object on the basis of size and colour it should be safe, and user-friendly."**
+**Problem Definition 1:** **"Design a box sorting machine which should sort the object on the basis of size and colour it should be safe, and user-friendly."**
 
 
 **1.3 Identify constraints**
@@ -71,7 +71,7 @@ Based on the information gathered through interaction with the client, initial s
 
 4. The machine should work at least for 3 hours in one go. 
 
-**Revised Problem definition 2:** **"Design a sorting machine which should sort an object on the basis of size and colour and it should be safe to use."Cost of the machine should range between Rs.3000 to Rs.3500 and weight of the machine should be not more than 2.5kgs.it should work continuously for 3 hrs. It should be able to sort box of minimum size 3cmx3cmx3cm ."**
+**Revised Problem definition 2:** **"Design a box sorting machine which should sort an object on the basis of size and colour and it should be safe to use."Cost of the machine should range between Rs.3000 to Rs.3500 and weight of the machine should be not more than 2.5kgs.it should work continuously for 3 hrs. It should be able to sort box of minimum size 3cmx3cmx3cm ."**
 
 **1.4 Establish functions**
 
@@ -89,4 +89,4 @@ Consider box of some dimension example a box of dimension 3cmx3cmx3cm.
 
 2. It should **indicate** the process of completion.
 
-**Revised problem definition 3:** "**Design a sorting machine which should sort object on the basis of size,colour and it  should be safe to use. "Cost of the machine should range between Rs.3000 to Rs.3500 and weight of the machine should not exceed 2.5kgs. It should be able to sort box of minimum size 3cmx3cmx3cm.It should work continuously for 3 hrs.It should indicate the process of completion and it should sort according to dimensions**."**
+**Revised problem definition 3:** "**Design a box sorting machine which should sort object on the basis of size,colour and it  should be safe to use. "Cost of the machine should range between Rs.3000 to Rs.3500 and weight of the machine should not exceed 2.5kgs. It should be able to sort box of minimum size 3cmx3cmx3cm.It should work continuously for 3 hrs.It should indicate the process of completion and it should sort according to dimensions**."**
