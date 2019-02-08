@@ -42,6 +42,8 @@ c. The machine should be easy to operate.
 
 d. The machine should work continuously for 3 hours.
 
+e. The machine should be affordable.  
+
 
 **1.2 Prioritize the identified design objectives**
 
