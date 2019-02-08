@@ -89,4 +89,6 @@ Consider box of some dimension example a box of dimension 3cmx3cmx3cm.
 
 2. It should **indicate** the process of completion.
 
+3. It should sort object in **one minute**.
+
 **Revised problem definition 3:** "**Design a box sorting machine which should sort object on the basis of size,colour and it  should be safe to use. "Cost of the machine should range between Rs.3000 to Rs.3500 and weight of the machine should not exceed 2.5kgs. It should be able to sort box of minimum size 3cmx3cmx3cm.It should work continuously for 3 hrs.It should indicate the process of completion and it should sort according to dimensions**."**
