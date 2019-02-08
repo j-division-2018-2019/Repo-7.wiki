@@ -1,5 +1,5 @@
 ## **Case Study**
-1.Need Statement:**"Sorting Machine"**
+1.Need Statement:**"Box Sorting Machine"**
 
 2.Designers: **Neha Chaudhary,Mathew Peters,Komal A L,Kunal Rajput**
 
@@ -17,7 +17,7 @@
 |1. What should be the dimension of object to be sorted?|3cmx3cmx3cm|
 |2. What should be the cost of machine?|Rs 3000 to Rs 3500  |**Identify constraints** |
 |3. What should be the weight of the machine which will sort the objects?|2.5kg                                       |
-|4. What should be the weight of the object to be sorted?|50 grams |
+|4. What should be the maximum weight of the object to be sorted?|50 grams |
 |1. Should the machine alert,if the weight of the object exceeds the limit?|     Yes                                            |
 |2. How many different types of size the machine should sort? |       large and small                            |**Establish functions**|
 |3. In how much time machine should sort object?|1 minute                                            |
@@ -40,9 +40,7 @@ b. The machine should sort the objects based on size and color.
 
 c. The machine should be easy to operate.
 
-d. The machine should work continuously for 3 hours.
-
-e. The machine should be affordable.  
+d. The machine should work continuously for 3 hours. 
 
 
 **1.2 Prioritize the identified design objectives**
