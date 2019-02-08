@@ -12,7 +12,7 @@
 |Questions such as               |   This question helps the designer to |     |
 |---------------------------------|---------------------------------------|------|
 |1. Should the machine work automatically or manually? |Automatic                                                                                         |
-|2. What kind of object should the machine sort?  |Chalk of different sizes and colors|**Clients problem**                         |                                                                                  
+|2. What kind of object should the machine sort?  |Chalk of different colors|**Clients problem**                         |                                                                                  
 |3. Do you need a machine which is portable?|  yes                                        
 |1. What should be the dimension of chalk to be sorted?|3mm Thick and 4 cm long|
 |2. What should be the cost of machine?|Rs 3000 to Rs 3500  |**Identify constraints** |
@@ -28,9 +28,10 @@ Following was the information obtained through basic research an customer intera
 
 |    Observation and from Lit.Survey       |          Requirements             |
 |------------------------------------------|-----------------------------------|
-|1. Based on the cost of competing machines in the market. |Cost of the machine should lie between **Rs 3000 to Rs 3500**.|
+|1. Based on the diameter of the chalk. |Diameter of chalk should be 3mm.|
 |2. Based on the weight of the machine so that it can be easily carried.|Weight of the machine should not exceed 2.5kgs.|                                                                                                       
-|3. Based on the mode of operation of competing machines, they are either completely manual or semi-automatic.|The machine should be completely automatic.|                                                                                          
+|3. Based on the mode of operation of competing machines, they are either completely manual or semi-automatic.|The machine should be completely automatic.|   
+                                                                                       
 
 **1.1 List of design objectives**
 
