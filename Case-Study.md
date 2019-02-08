@@ -50,7 +50,7 @@ Priority among various objectives is set through a technique called Pair-wise Co
 |   Goals  |  Sorting  |  Cost efficient | Safety  |  User friendly  |  Score  |
 |----------|----------|-----------------|--------------|-----------------|---------|         
 |Sorting    |     ****   |       1         |      0       |        1        |    2    |
-|Cost efficient|   0   |       ****       |      1       |        0          |  1        |
+|Cost efficient|   0   |       ****       |      1       |        1         |  2        |
 |Safety|       1    |       0          |   ****     |        0        |    1     |
 |User friendly|    0   |        0         |      1         |    ****      |     1    |
 
