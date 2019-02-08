@@ -56,7 +56,7 @@ Priority among various objectives is set through a technique called Pair-wise Co
 |Safety|       1    |       0          |   ****     |        0        |    1     |
 |User friendly|    0   |        0         |      1         |    ****      |     1    |
 
-Goals can be ranked in order of decreasing value of importance and hence it is safety, cost-efficient, and user-friendly.
+Goals can be ranked in order of decreasing value of importance and hence it is sorting, cost-efficient, safety and user-friendly.
 
 Based on the information gathered through interaction with the client, initial survey and completing phase 1.1 the problem statement is formulated as follows.
 
