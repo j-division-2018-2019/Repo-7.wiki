@@ -14,7 +14,7 @@
 |1. Should the machine work automatically or manually? |Automatic                                                                                         |
 |2. What kind of object should the machine sort?  |Cube Boxes of different sizes and colors|**Clients problem**                         |                                                                                  
 |3. Do you need a machine which is portable?|  yes                                        
-|1. What should be the dimension of object to be sorted?|4cmx4cmx4cm|
+|1. What should be the dimension of object to be sorted?|3cmx3cmx3cm|
 |2. What should be the cost of machine?|Rs 3000 to Rs 3500  |**Identify constraints** |
 |3. What should be the weight of the machine which will sort the objects?|2.5kg                                       |
 |4. What should be the weight of the object to be sorted?|50 grams |
@@ -67,11 +67,11 @@ Based on the information gathered through interaction with the client, initial s
 
 2. The machine should not exceed 2.5kgs.
 
-3. The machine should be able to sort a box of 4cmx4cmx4cm.
+3. The machine should be able to sort a box of minimum size 3cmx3cmx3cm.
 
 4. The machine should work at least for 3 hours in one go. 
 
-**Revised Problem definition 2:** **"Design a sorting machine which should sort an object on the basis of size and colour and it should be safe to use."Cost of the machine should range between Rs.3000 to Rs.3500 and weight of the machine should be not more than 2.5kgs.it should work continuously for 3 hrs. It should be able to sort box of size 4cmx4cmx4cm ."**
+**Revised Problem definition 2:** **"Design a sorting machine which should sort an object on the basis of size and colour and it should be safe to use."Cost of the machine should range between Rs.3000 to Rs.3500 and weight of the machine should be not more than 2.5kgs.it should work continuously for 3 hrs. It should be able to sort box of minimum size 3cmx3cmx3cm ."**
 
 **1.4 Establish functions**
 
@@ -89,4 +89,4 @@ Consider box of some dimension example
 
 2. It should **indicate** the process of completion.
 
-**Revised problem definition 3:** "**Design a sorting machine which should sort object on the basis of size and it  should be safe to use. "Cost of the machine should range between Rs.3000 to Rs.3500 and weight of the machine should not exceed 2.5kgs. It should be able to sort box of size 4cmx4cmx4cm.It should work continuously for 3 hrs.It should indicate the process of completion and it should sort according to dimensions**."**
+**Revised problem definition 3:** "**Design a sorting machine which should sort object on the basis of size and it  should be safe to use. "Cost of the machine should range between Rs.3000 to Rs.3500 and weight of the machine should not exceed 2.5kgs. It should be able to sort box of minimum size 3cmx3cmx3cm.It should work continuously for 3 hrs.It should indicate the process of completion and it should sort according to dimensions**."**
