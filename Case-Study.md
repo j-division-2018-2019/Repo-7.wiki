@@ -1,5 +1,5 @@
 ## **Case Study**
-1.Need Statement:**"Chalk Sorting Machine"**
+1.Need Statement:**"Lego Sorting Machine"**
 
 2.Designers: **Neha Chaudhary,Mathew Peters,Komal A L,Kunal Rajput**
 
@@ -12,15 +12,19 @@
 |Questions such as               |   This question helps the designer to |     |
 |---------------------------------|---------------------------------------|------|
 |1. Should the machine work automatically or manually? |Automatic                                                                                         |
-|2. What kind of object should the machine sort?  |Chalk of different colors|**Clients problem**                         |                                                                                  
-|3. Do you need a machine which is portable?|  yes                                        
-|1. What should be the dimension of chalk to be sorted?|3mm Thick and 4 cm long|
-|2. What should be the cost of machine?|Rs 3000 to Rs 3500  |**Identify constraints** |
-|3. What should be the weight of the machine which will sort the objects?|2.5kg                                       |
+|2. What should the machine sort?  |Lego of different colors|
+|3. On what basis should the machine sort object|Shape and Color|**Clients problem**                         |   
+|4. What could be the color of object which machine will sort|Red,Yellow and Blue. 
+|5. What could be the different shapes of lego?|Rectangle and Circle.                                                                               
+|6. Do you need a machine which is portable?|  Yes                                        
+|1. What should be the dimension of lego?|3cmx3cmx3cm|
+|2. What should be the cost of machine?|Rs 3000 to Rs 3500  
+|3. What should be the approximate weight of sorting machine?|2.5kg |**Identify constraints** |                                  
 |4. What should be the maximum weight of the object to be sorted?|20 grams |
+|5. In how much time machine should sort object?|1 minute 
 |1. Should the machine alert,if the weight of the object exceeds the limit?|     Yes                                            |
-|2. How many different types of size the machine should sort? |       large and small                            |**Establish functions**|
-|3. In how much time machine should sort object?|1 minute                                            |
+|2. How many different types of size the machine should sort? |       large and small     |**Establish functions**|
+                                           |
                                                                           
 Brainstorming and basic literature survey helps the design team to understand the problem and helps to arrive at defining problem statement.
 
