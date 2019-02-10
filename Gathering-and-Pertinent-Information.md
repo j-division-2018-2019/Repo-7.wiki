@@ -117,10 +117,19 @@ A breadboard is a solderless device for temporary prototype with electronics and
 <p align="center"><img src="https://core-electronics.com.au/media/catalog/product/cache/1/image/650x650/fe1bcd18654db18f328c2faaaf3c690a/t/-/t-043-1_11.png">
 
 <p align="center">Fig.12 Bread Board [14]
+
+### 8.   Color Sensor
+The color sensor detects the color of the surface, usually in the RGB scale. Color is the result of interaction between a light source, an object and an observer.Color sensors have a variety of applications including detection of environment, choosing the right product and sorting.
+<p align="center"><img src="http://www.alselectro.com/images/Image-1_84k163xn.jpg">
+
+<p align="center">Fig.13 Color Sensor [15]
+
+### 9.    Potentiometer
+A potentiometer is a three-terminal resistor with a sliding or rotating contact that forms an adjustable voltage divider. If only two terminals are used, one end and the wiper, it acts as a variable resistor or rheostat.
+<p align="center"><img src="https://cdn.sparkfun.com//assets/parts/1/2/8/0/1/14624-Rotary_Potentiometer_-_100k_Ohm__Logarithmic__Panel_Mount_-01a.jpg">
+
+<p align="center">Fig.14 Potentiometer [16]
  
-
-
-
 
  All the information gathered through all the portals and websites are recent and will certainly help us in the completion of our project.<br>
 
@@ -133,6 +142,15 @@ Sl. No.|Components or Parts used|Mechanism/working Principle Identified|Links
 3| USB cabels| Uni-versal serial bus which forms a connection interface between the computer and the electronic devices.| https://www.google.com/search?tbm=isch&sa=1&ei=EixbXND6IJSavQSh54fIAw&q=usb+cable&oq=usb+cable&gs_l=img.3..0l10.38362.43695..43941...1.0..4.426.4139.2-12j1j1......2....1..gws-wiz-img.....0..0i67j35i39j0i5i30.SQXUr8fXT0c#imgrc=goyDyOlzKOjB3M:|
 4|Stepper Motor|The operation of this motor works on the principle that unlike poles attract each other and like poles repel each other. When the stator windings are excited with a DC supply, it produces magnetic flux and establishes the North and South poles|https://cdn.sparkfun.com//assets/parts/5/3/9/7/10846-04.jpg|
 5|IR sensor|An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings. An IR sensor can measure the heat of an object as well as detects the motion.| https://www.google.com/search?q=ir+sensor&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjTreKl5afgAhWIL48KHa9vAQkQ_AUIDigB&biw=1536&bih=754|
+
+Sl. No.|Name|Price of components
+-|-|-|
+|1|Arduino mega 2560|930
+|2|Bread Board|75
+|3|Servo Motor|60
+|4|IR Sensor|60
+|5|DC Motor|175
+
 ## **Direct solutions for the given Need Statement:**
 
    The direct solution to the given need statement is that we are designing an efficient sorting machine which will sort objects on the basis of size and colour.
@@ -203,6 +221,10 @@ https://www.google.com/search?biw=1536&bih=754&tbm=isch&sa=1&ei=Ya5bXJjQI4uo9QOr
 https://www.google.com/search?q=conveyor+belt&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiypJjn-qjgAhUK4o8KHalMD-IQ_AUIDigB&biw=1536&bih=754#imgrc=Ht2fDZJB5oP0EM: [13]
 
 https://www.google.com/search?q=bread+board&source=lnms&tbm=isch&sa=X&ved=0ahUKEwi37ofC_ajgAhUCb30KHeayA9QQ_AUIDigB&biw=1536&bih=754#imgrc=DYL4Vwz4YUaZaM: [14]
+
+https://www.google.com/search?q=color+sensor&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiE_saC1rHgAhWIfysKHQz3AFsQ_AUIDigB&biw=1536&bih=754#imgrc=kNXJrz6q16-xfM: [15]
+
+https://www.google.com/search?q=potentiometer&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiPweGJ2LHgAhVYeH0KHd4-A94Q_AUIDigB&biw=1536&bih=754#imgrc=uVczhXu879YfuM: [16]
 
 
 
