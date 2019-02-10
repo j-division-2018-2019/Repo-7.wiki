@@ -150,6 +150,10 @@ Sl. No.|Name|Price of components
 |3|Servo Motor|60
 |4|IR Sensor|60
 |5|DC Motor|175
+|6|Stepper Motor|200
+|7|Voltage Regulator|90
+|8|Color Sensor|400
+|9|Bluetooth Module|240
 
 ## **Direct solutions for the given Need Statement:**
 
