@@ -24,7 +24,7 @@
 |1. Should the machine alert,if the weight of the object exceeds the limit?|     Yes                                            
 |2. Should the machine work automatically or manually? |Automatic |**Establish functions**|                                                                                        
 |3. Do you want the machine to pick the lego on its own? |            
-                                           |
+                                           
                                                                           
 Brainstorming and basic literature survey helps the design team to understand the problem and helps to arrive at defining problem statement.
 
