@@ -14,9 +14,9 @@
 |1. What should the machine sort?  |Lego of different colors|  
 |2. On what basis should the machine sort object|Shape and Color|**Clients problem**                         |   
 |3. What could be the color of object which machine will sort|Red,Yellow and Blue. 
-|4. What could be the different shapes of lego?|Rectangle and Circle.                                                                               
+|4. What could be the different shapes of lego objects to be sorted?|Rectangular lego objects and Circlular lego objects.                                                                               
 |5. Do you need a machine which is portable?|  Yes                                        
-|1. What should be the dimension of lego?|3cmx3cmx3cm
+|1. What should be the dimensions of lego objects?|approxitely 5cmx5cm rectangular objects and 5cm radius circular objects.
 |2. What should be the cost of machine?|Rs 3000 to Rs 3500  
 |3. What should be the approximate weight of sorting machine?|2.5kg |**Identify constraints** |                                  
 |4. What should be the maximum weight of the object to be sorted?|25 grams 
@@ -32,7 +32,7 @@ Following was the information obtained through basic research an customer intera
 
 |    Observation and from Lit.Survey       |          Requirements             |
 |------------------------------------------|-----------------------------------|
-|1. Based on the dimension of lego. |Dimension of lego should be 3cmx3cmx3cm.|
+|1. Based on the dimension of lego. |Dimension of lego should be 5cmx5cm.|
 |2. Based on the weight of the machine so that it can be easily carried.|Weight of the machine should not exceed 2.5kgs.|                                                                                                       
 |3. Based on the mode of operation of competing machines, they are either completely manual or semi-automatic.|The machine should be completely automatic.|   
                                                                                        
@@ -72,13 +72,13 @@ Based on the information gathered through interaction with the client, initial s
 
 2. The machine should not exceed 2.5kgs.
 
-3. The machine should be able to sort lego of dimension 3cmx3cmx3cm.
+3. The machine should be able to sort lego of dimension 5cmx5cm.
 
 4. The machine should work at least for 3 hours in one go. 
 
 5. The maximum weight of lego should be 25 grams. 
 
-**Revised Problem definition 2:** **"Design a lego sorting machine which should sort lego on the basis of shape and color and it should be rugged and safe to use."Cost of the machine should range between Rs.3000 to Rs.3500 and weight of the machine should be not more than 2.5kgs and it should work continuously for 3 hrs. It should be able to sort lego of minimum size 3cmx3cmx3cm."**
+**Revised Problem definition 2:** **"Design a lego sorting machine which should sort lego on the basis of shape and color and it should be rugged and safe to use."Cost of the machine should range between Rs.3000 to Rs.3500 and weight of the machine should be not more than 2.5kgs and it should work continuously for 3 hrs. It should be able to sort lego of minimum size 5cmx5cm."**
 
 **1.4 Establish functions**
 
@@ -90,7 +90,7 @@ A function involves the following two components.
 
 * A noun representing the object on which the action verb takes place.
 
-Consider Lego of some dimension 3cmx3cmx3cm.
+Consider Lego of some dimension 5cmx5cm.
 
 1. The machine should **perform** sorting on the basis of shape and color.
 
@@ -98,4 +98,4 @@ Consider Lego of some dimension 3cmx3cmx3cm.
 
 3. The machine should be **automatic**.
 
-**Revised problem definition 3:** "**Design a lego sorting machine which should sort lego on the basis of shape and color and it should be rugged and safe to use."Cost of the machine should range between Rs.3000 to Rs.3500 and weight of the machine should not exceed 2.5kgs. It should be able to sort lego of minimum size 3cmx3cmx3cm.It should work continuously for 3 hrs.It should indicate the process of completion**."**
+**Revised problem definition 3:** "**Design a lego sorting machine which should sort lego on the basis of shape and color and it should be rugged and safe to use."Cost of the machine should range between Rs.3000 to Rs.3500 and weight of the machine should not exceed 2.5kgs. It should be able to sort lego of minimum size 5cmx5cm.It should work continuously for 3 hrs.It should indicate the process of completion**."**
