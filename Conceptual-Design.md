@@ -22,8 +22,8 @@ Steps | User Actions | System Behaviour|
 -|-|-|
 1.|Place Lego object| |
 2.| |Receive Lego object
-3.|Input Design|
-4.| |Accept Design
+3.|Input Shape and Color|
+4.| |Accept Shape and Color
 5.| |Estimate the area| 
 
 **SORTING LEGO OBJECTS**
