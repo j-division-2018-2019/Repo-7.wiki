@@ -26,7 +26,7 @@ Steps | User Actions | System Behaviour|
 4.| |Accept Design
 5.| |Estimate the area| 
 
-**CUTTING PAPER**
+**SORTING LEGO OBJECTS**
 
 Steps|User Actions| System Behavior
 -|-|-|
