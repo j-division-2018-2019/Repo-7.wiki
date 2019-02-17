@@ -1,0 +1,91 @@
+## Lego object sorting Machine
+### Black Box Representation
+
+
+
+
+
+
+### Main functions of the system
+
+1.Receive the input.
+
+2.Sorting lego objects based on shapes and color.
+
+3.Indicating the completion of the process.
+
+
+### User Interaction-System Behavior
+
+**RECIEVING INPUT**
+
+Steps | User Actions | System Behaviour|
+-|-|-|
+1.|Place Lego object| |
+2.| |Receive Lego object
+3.|Input Design|
+4.| |Accept Design
+5.| |Estimate the area| 
+
+**CUTTING PAPER**
+
+Steps|User Actions| System Behavior
+-|-|-|
+1.| |Place Lego object in front of IR sensor.
+2.| |Fix the initial position.
+3.| |Bring the sorting device at initial position.
+4.| |Start functioning of the sorting device.
+5.| |Sort the Lego object.
+
+
+**NOTIFICATION**
+
+
+Steps|User Actions|System Behavior
+-|-|-|
+1.| |Notify the process of completion.
+2.|Collect the Lego based on shapes and color |
+
+
+
+
+
+
+
+
+### Functional Tree
+
+
+
+
+
+
+
+### Glass Box Representation 
+
+
+
+
+
+
+
+
+### Morphological Chart
+
+Alternative means of achieving the functions.
+
+Function| Mean1| Mean2| Mean3
+-|-|-|-|
+1.Input Supply| AC supply|Battery|-
+2.Movement of the cutter| Cartesian| Polar|-
+3.Cutting| Using Lasers| Using Blades|Guillotine Trimmer
+
+## Conceptual designs
+
+### Design 1
+
+### Design 2
+
+### Design 3
+
+### Design 4
