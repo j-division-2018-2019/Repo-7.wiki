@@ -9,9 +9,11 @@
 
 1.Receive the input.
 
-2.Sorting lego objects based on shapes and color.
+2.Sensing.
 
-3.Indicating the completion of the process.
+3.Sorting lego objects based on shapes and color.
+
+4.Indicating the completion of the process.
 
 
 ### User Interaction-System Behavior
@@ -78,8 +80,8 @@ Function| Mean1| Mean2| Mean3
 1.Input Supply| AC supply|Battery|Bluetooth
 2.Sorting of Lego objects| IR sensor TCS3400| IR sensor TCS3200|IR sensor TCS34715
 3.Tranferring|Pick and place robot|Slidilng|Conveyer Belt
-4.Collecting|Container|  | 
-5.Notification|Buzzer|Mobile Screen|Light
+4.Collecting|Container(boxes)|Box with partitions  |Bowls 
+5.Notification|Buzzer|Mobile Screen|LED Light
 
 ## Conceptual designs
 
