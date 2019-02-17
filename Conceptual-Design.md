@@ -24,17 +24,17 @@ Steps | User Actions | System Behaviour|
 2.| |Receive Lego object
 3.|Input Shape and Color|
 4.| |Accept Shape and Color
-5.| |Estimate the area| 
+5.| |Sense the Lego object|
+6.| |Estimate the area| 
 
 **SORTING LEGO OBJECTS**
 
 Steps|User Actions| System Behavior
 -|-|-|
 1.| |Place Lego object in front of IR sensor.
-2.| |Fix the initial position.
-3.| |Bring the sorting device at initial position.
-4.| |Start functioning of the sorting device.
-5.| |Sort the Lego object.
+2.| |Sense the Lego Object.
+3.| |Start the conveyer belt.
+4.| |Sort and Drop the Lego objects based on shape and color in the respective containers.
 
 
 **NOTIFICATION**
@@ -43,7 +43,7 @@ Steps|User Actions| System Behavior
 Steps|User Actions|System Behavior
 -|-|-|
 1.| |Notify the process of completion.
-2.|Collect the Lego based on shapes and color |
+2.| |Collect the Lego based on shapes and color |
 
 
 
@@ -75,8 +75,11 @@ Alternative means of achieving the functions.
 
 Function| Mean1| Mean2| Mean3
 -|-|-|-|
-1.Input Supply| AC supply|Battery|-
-2.Sorting of Lego objects| Color| Shape|-
+1.Input Supply| AC supply|Battery|Bluetooth
+2.Sorting of Lego objects| IR sensor TCS3400| IR sensor TCS3200|IR sensor TCS34715
+3.Tranferring|Pick and place robot|Slidilng|Conveyer Belt
+4.Collecting|Container|  | 
+5.Notification|Buzzer|Mobile Screen|Light
 
 ## Conceptual designs
 
