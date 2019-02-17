@@ -4,8 +4,6 @@
 
 
 
-
-
 ### Main functions of the system
 
 1.Receive the input.
