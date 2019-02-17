@@ -1,6 +1,7 @@
 ## Lego object sorting Machine
 ### Black Box Representation
 
+![blackbox](https://user-images.githubusercontent.com/47315088/52917091-48c56c00-330d-11e9-8e9d-123453d82763.png)
 
 
 
@@ -75,8 +76,7 @@ Alternative means of achieving the functions.
 Function| Mean1| Mean2| Mean3
 -|-|-|-|
 1.Input Supply| AC supply|Battery|-
-2.Movement of the cutter| Cartesian| Polar|-
-3.Cutting| Using Lasers| Using Blades|Guillotine Trimmer
+2.Sorting of Lego objects| Color| Shape|-
 
 ## Conceptual designs
 
