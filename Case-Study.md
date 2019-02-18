@@ -62,7 +62,7 @@ Goals can be ranked in order of decreasing value of importance and hence it is c
 
 Based on the information gathered through interaction with the client, initial survey and completing phase 1.1 the problem statement is formulated as follows.
 
-**Problem Definition 1:** **"Design a Lego sorting machine which should sort the Lego on the basis of shape and color it should not be rugged and it should be safe to use."**
+**Problem Definition 1:** **"Design a Lego sorting machine which should sort square and circular Lego objects on the basis of shape and color it should not be rugged and it should be safe to use."**
 
 
 **1.3 Identify constraints**
