@@ -97,6 +97,7 @@ color sorting machine
 
 ### Design 3
 
+![conveyor 2](https://user-images.githubusercontent.com/47315088/52959707-e166f500-33bc-11e9-825a-4ee287753d2c.jpg)
 
 
 ### Design 4
