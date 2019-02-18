@@ -76,9 +76,9 @@ Alternative means of achieving the functions.
 
 Function| Mean1| Mean2| Mean3
 -|-|-|-|
-1.Input Supply| AC supply|Battery|Bluetooth
-2.Sorting of Lego objects| IR sensor TCS3400| IR sensor TCS3200|IR sensor TCS34715
-3.Tranferring|Pick and place robot|Slidilng|Conveyer Belt
+1.Communication| Wired|Wi-Fi|Module|Bluetooth
+2.Sorting of Lego objects| IR sensor TCS3400| Ultrasonic Sensor|Switch
+3.Transferring|Pick and place robot|Slidilng|Conveyer Belt
 4.Collecting|Container(boxes)|Box with partitions  |Bowls 
 5.Notification|Buzzer|Mobile Screen|LED Light
 
