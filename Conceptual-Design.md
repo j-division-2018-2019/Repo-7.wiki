@@ -99,6 +99,4 @@ color sorting machine
 
 
 
-
-
 ### Design 4
