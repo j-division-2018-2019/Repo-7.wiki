@@ -101,3 +101,7 @@ color sorting machine
 
 
 ### Design 4
+
+
+![new doc 2019-02-18 20 54 42](https://user-images.githubusercontent.com/47315088/52960868-b0d48a80-33bf-11e9-882f-b6b0392645e7.jpg)
+
