@@ -7,11 +7,13 @@
 
 ### Main functions of the system
 
-1.Receive the input.
+1.Receive the input power supply.
 
-2.Sensing.
+2.Receive the lego objects to be sorted.
 
-3.Sorting lego objects based on shapes and color.
+3.Sensing.
+
+4.Sorting lego objects based on shapes and color.
 
 4.Indicating the completion of the process.
 
