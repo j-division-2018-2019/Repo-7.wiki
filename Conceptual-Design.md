@@ -91,6 +91,9 @@ Function| Mean1| Mean2| Mean3
 
 ### Design 2
 
+
+![xjdvy4kjqcgttcdls9nctf89](https://user-images.githubusercontent.com/47315088/52955680-47e71580-33b3-11e9-8895-e16178e875ee.jpg)
+
 ### Design 3
 
 ### Design 4
