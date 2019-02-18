@@ -27,7 +27,6 @@ Steps | User Actions | System Behaviour|
 3.|Input Shape and Color|
 4.| |Accept Shape and Color
 5.| |Sense the Lego object|
-6.| |Estimate the area| 
 
 **SORTING LEGO OBJECTS**
 
