@@ -97,6 +97,5 @@ color sorting machine
 
 ### Design 3
 
-![img_20190218_200524](https://user-images.githubusercontent.com/47315088/52957886-ceeabc80-33b8-11e9-81f8-69411ff8bc86.jpg)
 
 ### Design 4
