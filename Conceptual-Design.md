@@ -34,7 +34,7 @@ Steps|User Actions| System Behavior
 -|-|-|
 1.| |Place Lego object in front of IR sensor.
 2.| |Sense the Lego Object.
-3.| |Start the conveyer belt.
+3.| |Start the conveyor belt.
 4.| |Sort and Drop the Lego objects based on shape and color in the respective containers.
 
 
@@ -66,7 +66,9 @@ Steps|User Actions|System Behavior
 
 
 
-![screenshot 3](https://user-images.githubusercontent.com/47315088/52961154-4bcd6480-33c0-11e9-9b87-93d0a03e9a85.png)
+
+![screenshot 6](https://user-images.githubusercontent.com/47315088/52961328-af579200-33c0-11e9-8b7b-72b32af1507c.png)
+
 
 
 
@@ -79,7 +81,7 @@ Function| Mean1| Mean2| Mean3
 -|-|-|-|
 1.Communication| Wired|Wi-Fi|Module|Bluetooth
 2.Sorting of Lego objects| IR sensor TCS3400| Ultrasonic Sensor|Switch
-3.Transferring|Pick and place robot|Sliding|Conveyer Belt
+3.Transferring|Pick and place robot|Sliding|Conveyor Belt
 4.Collecting|Container(boxes)|Box with partitions  |Bowls 
 5.Notification|Buzzer|Mobile Screen|LED Light
 
@@ -90,6 +92,8 @@ color sorting machine
 
 ![color sorter](https://user-images.githubusercontent.com/47315088/52955286-46691d80-33b2-11e9-9dda-667f6598207c.jpg)
 
+In the above design we will place the object in the funnel after which object will be sensed by IR sensor .
+Then object will be sorted based on color in the respective containers with the help of sliding mechanism.
 
 ### Design 2
 
@@ -105,4 +109,8 @@ color sorting machine
 
 
 ![new doc 2019-02-18 20 54 42](https://user-images.githubusercontent.com/47315088/52960868-b0d48a80-33bf-11e9-882f-b6b0392645e7.jpg)
+In the above design with the help of gravitational slide we will place the object on conveyor belt.
+Then the object will be placed on a platform which is placed under IR sensor.
+IR sensor will sense the object.
+After this pick and place hand will place the object according to color and shape.
 
