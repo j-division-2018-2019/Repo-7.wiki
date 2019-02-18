@@ -85,6 +85,7 @@ Function| Mean1| Mean2| Mean3
 ## Conceptual designs
 
 ### Design 1
+color sorting machine
 
 ![color sorter](https://user-images.githubusercontent.com/47315088/52955286-46691d80-33b2-11e9-9dda-667f6598207c.jpg)
 
