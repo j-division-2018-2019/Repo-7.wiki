@@ -53,16 +53,16 @@ Priority among various objectives is set through a technique called Pair-wise Co
 
 |   Goals  |  Rugged  |  Cost efficient | Portable  |  Appearance  |  Score  |
 |----------|----------|-----------------|--------------|-----------------|---------|         
-|Rugged    |     ****   |       0         |      0       |        0        |    0    |
-|Cost efficient|   1   |       ****       |      1       |        1         |  3        |
+|Rugged    |     ****   |       1         |      0       |        1        |    2    |
+|Cost efficient|   0   |       ****       |      1       |        1         |  2        |
 |Portable|       1    |       0          |   ****     |        0        |    1     |
-|Appearance|    1   |        0         |      1         |    ****      |     2    |
+|Appearance|    0   |        0         |      1         |    ****      |     1    |
 
 Goals can be ranked in order of decreasing value of importance and hence it is cost-efficient, Portable and good Appearance.
 
 Based on the information gathered through interaction with the client, initial survey and completing phase 1.1 the problem statement is formulated as follows.
 
-**Problem Definition 1:** **"Design a Lego sorting machine which should sort square and circular Lego objects on the basis of shape and color it should not be rugged and it should be safe to use."**
+**Problem Definition 1:** **"Design a Lego sorting machine which should sort square and circular Lego objects on the basis of shape and color it should be rugged and it should be safe to use."**
 
 
 **1.3 Identify constraints**
@@ -77,7 +77,7 @@ Based on the information gathered through interaction with the client, initial s
 
 5. The maximum weight of lego should be 25 grams. 
 
-**Revised Problem definition 2:** **"Design a lego sorting machine which should sort square and circular lego objects on the basis of shape and color,it should not be rugged,it should be safe to use,"Cost of the machine should range between Rs.3000 to Rs.3500 and weight of the machine should not be more than 2.5kgs and it should work continuously for 3 hrs,It should be able to sort lego objects of minimum weight 25gms."**
+**Revised Problem definition 2:** **"Design a lego sorting machine which should sort square and circular lego objects on the basis of shape and color,it should be rugged,it should be safe to use,"Cost of the machine should range between Rs.3000 to Rs.3500 and weight of the machine should not be more than 2.5kgs and it should work continuously for 3 hrs,It should be able to sort lego objects of minimum weight 25gms."**
 
 **1.4 Establish functions**
 
@@ -97,4 +97,4 @@ Consider Lego objects of circular and square in shape.
 
 3. The machine should be **automatic**.
 
-**Revised problem definition 3:** "**Design a lego sorting machine which should sort square and circular lego objects on the basis of shape and color,it should not be rugged,it should be safe to use."Cost of the machine should range between Rs.3000 to Rs.3500 and weight of the machine should not exceed 2.5kgs. It should be able to sort lego of minimum weight of 25gms,It should work continuously for 3 hrs,It should indicate the process of completion**."**
+**Revised problem definition 3:** "**Design a lego sorting machine which should sort square and circular lego objects on the basis of shape and color,it should be rugged,it should be safe to use."Cost of the machine should range between Rs.3000 to Rs.3500 and weight of the machine should not exceed 2.5kgs. It should be able to sort lego of minimum weight of 25gms,It should work continuously for 3 hrs,It should indicate the process of completion**."**
