@@ -105,6 +105,7 @@ Then object will be sorted based on color in the respective containers with the 
 ### Design 3
 
 ![conveyor 2](https://user-images.githubusercontent.com/47315088/52959707-e166f500-33bc-11e9-825a-4ee287753d2c.jpg)
+The lego object will be placed inside the collector and on to the conveyor belt ,sensors are placed at the sides of the conveyor belt and the object are been sorted based on color and shapes and will be dropped in respective boxes.
 
 
 ### Design 4
