@@ -13,7 +13,7 @@
 |---------------------------------|---------------------------------------|------|
 |1. What should the machine sort?  |Lego of different colors|  
 |2. On what basis should the machine sort object|Shape and Color|**Clients problem**                         |   
-|3. What could be the color of object which machine will sort|Red,Yellow and Blue. 
+|3. What could be the color of object which machine will sort|Red and Blue. 
 |4. What could be the different shapes of lego objects to be sorted?|square lego objects and Circlular lego objects.                                                                               
 |5. Do you need a machine which is portable?|  Yes                                        
 |1. What should be the cost of machine?|Rs 3000 to Rs 3500  
