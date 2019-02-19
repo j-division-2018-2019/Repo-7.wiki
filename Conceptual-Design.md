@@ -70,7 +70,7 @@ Steps|User Actions|System Behavior
 
 
 
-![screenshot 11](https://user-images.githubusercontent.com/47315088/52987936-43f2dc00-3423-11e9-9a60-baf2a1c60bbb.png)
+![screenshot 6](https://user-images.githubusercontent.com/47030784/52989150-21af8d00-3428-11e9-85da-0870a56479ae.png)
 
 
 
