@@ -8,6 +8,6 @@ TEAM 7
 
 **Under guidance of**
 
-Sushma V Mam
+Sushma  
 
  
