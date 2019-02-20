@@ -80,11 +80,10 @@ Alternative means of achieving the functions.
 
 Function| Mean1| Mean2| Mean3
 -|-|-|-|
-1.Communication| Wired|Wi-Fi|Module|Bluetooth
-2.Sorting of Lego objects| ![ir sensor](https://user-images.githubusercontent.com/47315088/53117362-bc1ae800-3570-11e9-9800-d71ab2c28095.jpg)
-| Ultrasonic Sensor|Switch
-3.Transferring|Pick and place robot|Sliding|Conveyor Belt
-4.Collecting|Container(boxes)|Box with partitions  |Bowls 
+1.Communication| Wired|![c1304_17 - wi-fi](https://user-images.githubusercontent.com/47315088/53117650-63981a80-3571-11e9-816c-2b0481c7cc4c.jpg)|![gp30-demo-module](https://user-images.githubusercontent.com/47315088/53117744-9b9f5d80-3571-11e9-9801-9b788d102604.jpg)|Bluetooth
+2.Sorting of Lego objects| ![ir sensor](https://user-images.githubusercontent.com/47315088/53117362-bc1ae800-3570-11e9-9800-d71ab2c28095.jpg)| Ultrasonic Sensor|![ae235](https://user-images.githubusercontent.com/47315088/53117689-7f9bbc00-3571-11e9-91ab-b271ca39650e.jpg)
+3.Transferring|![12463-8138974](https://user-images.githubusercontent.com/47315088/53117646-609d2a00-3571-11e9-83dd-70e3121e363a.jpg)|Sliding|![heavy-duty-conveyor-belt-system-500x500](https://user-images.githubusercontent.com/47315088/53117523-1ae06180-3571-11e9-8db4-564c2dff145f.jpg)
+4.Collecting|![corrugated-container-boxes-500x500](https://user-images.githubusercontent.com/47315088/53117461-fab0a280-3570-11e9-93fc-e033d75a62d1.jpg)|![box-partitions-paperboard](https://user-images.githubusercontent.com/47315088/53117724-917d5f00-3571-11e9-9ca5-9eed3b540d12.png) |![guest_0530e572-27c2-4da1-89dd-eb66e88429f9](https://user-images.githubusercontent.com/47315088/53117738-98a46d00-3571-11e9-858e-9d7cc479b4a3.jpg)
 5.Notification|Buzzer|Mobile Screen|LED Light
 
 ## Conceptual designs
