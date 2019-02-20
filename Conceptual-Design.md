@@ -80,11 +80,11 @@ Alternative means of achieving the functions.
 
 Function| Mean1| Mean2| Mean3
 -|-|-|-|
-1.Communication| Wired|![c1304_17 - wi-fi](https://user-images.githubusercontent.com/47315088/53117650-63981a80-3571-11e9-816c-2b0481c7cc4c.jpg)|![gp30-demo-module](https://user-images.githubusercontent.com/47315088/53117744-9b9f5d80-3571-11e9-9801-9b788d102604.jpg)|Bluetooth
-2.Sorting of Lego objects| ![ir sensor](https://user-images.githubusercontent.com/47315088/53117362-bc1ae800-3570-11e9-9800-d71ab2c28095.jpg)| Ultrasonic Sensor|![ae235](https://user-images.githubusercontent.com/47315088/53117689-7f9bbc00-3571-11e9-91ab-b271ca39650e.jpg)
+1.Communication|![kisspng-electrical-cable-wire-gauge-wired-communication-5b3aaad0b50d81 8339888015305714727416](https://user-images.githubusercontent.com/47315088/53118302-cfc74e00-3572-11e9-9ebf-f408ce4f12a5.jpg)|![c1304_17 - wi-fi](https://user-images.githubusercontent.com/47315088/53117650-63981a80-3571-11e9-816c-2b0481c7cc4c.jpg)|![gp30-demo-module](https://user-images.githubusercontent.com/47315088/53117744-9b9f5d80-3571-11e9-9801-9b788d102604.jpg)|Bluetooth
+2.Sorting of Lego objects| ![ir sensor](https://user-images.githubusercontent.com/47315088/53117362-bc1ae800-3570-11e9-9800-d71ab2c28095.jpg)|![ultrasonic-sensor-500x500](https://user-images.githubusercontent.com/47315088/53118199-955db100-3572-11e9-870e-4cacfa1fa85a.jpg)|![ae235](https://user-images.githubusercontent.com/47315088/53117689-7f9bbc00-3571-11e9-91ab-b271ca39650e.jpg)
 3.Transferring|![12463-8138974](https://user-images.githubusercontent.com/47315088/53117646-609d2a00-3571-11e9-83dd-70e3121e363a.jpg)|Sliding|![heavy-duty-conveyor-belt-system-500x500](https://user-images.githubusercontent.com/47315088/53117523-1ae06180-3571-11e9-8db4-564c2dff145f.jpg)
 4.Collecting|![corrugated-container-boxes-500x500](https://user-images.githubusercontent.com/47315088/53117461-fab0a280-3570-11e9-93fc-e033d75a62d1.jpg)|![box-partitions-paperboard](https://user-images.githubusercontent.com/47315088/53117724-917d5f00-3571-11e9-9ca5-9eed3b540d12.png) |![guest_0530e572-27c2-4da1-89dd-eb66e88429f9](https://user-images.githubusercontent.com/47315088/53117738-98a46d00-3571-11e9-858e-9d7cc479b4a3.jpg)
-5.Notification|Buzzer|Mobile Screen|LED Light
+5.Notification|![squishy-circuits_piezzo-buzzer](https://user-images.githubusercontent.com/47315088/53118013-2e3ffc80-3572-11e9-9be8-1169a16e19fd.jpg)|![samsung-j7-glass-500x500](https://user-images.githubusercontent.com/47315088/53118031-34ce7400-3572-11e9-9090-8adff2751f96.jpg)|![led-lights-4](https://user-images.githubusercontent.com/47315088/53118142-7c550000-3572-11e9-9a8e-768d93af26f4.jpg)
 
 ## Conceptual designs
 
