@@ -81,7 +81,8 @@ Alternative means of achieving the functions.
 Function| Mean1| Mean2| Mean3
 -|-|-|-|
 1.Communication| Wired|Wi-Fi|Module|Bluetooth
-2.Sorting of Lego objects| IR sensor TCS3400| Ultrasonic Sensor|Switch
+2.Sorting of Lego objects| ![ir sensor](https://user-images.githubusercontent.com/47315088/53117362-bc1ae800-3570-11e9-9800-d71ab2c28095.jpg)
+| Ultrasonic Sensor|Switch
 3.Transferring|Pick and place robot|Sliding|Conveyor Belt
 4.Collecting|Container(boxes)|Box with partitions  |Bowls 
 5.Notification|Buzzer|Mobile Screen|LED Light
