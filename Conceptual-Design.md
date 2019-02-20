@@ -70,8 +70,8 @@ Steps|User Actions|System Behavior
 
 
 
-![screenshot 13](https://user-images.githubusercontent.com/47315088/53116827-93462300-356f-11e9-84d9-316fbf77077e.png)
 
+![screenshot 15](https://user-images.githubusercontent.com/47315088/53117237-72ca9880-3570-11e9-8b48-ddeefb6f058e.png)
 
 
 ### Morphological Chart
