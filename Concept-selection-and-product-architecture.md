@@ -37,7 +37,7 @@ Design Idea No| Objective | Score given | Justification
 
 Design Idea No| Objective | Score given | Justification
 -|-|-|-|
-3.|Safe to Use|  | 
+2.|Safe to Use|  | 
 | |Accuracy|  | 
 | |Portability|  | 
 | |Use of Standard Parts|  |
@@ -45,7 +45,7 @@ Design Idea No| Objective | Score given | Justification
 
 Design Idea No| Objective | Score given | Justification
 -|-|-|-|
-4.|Safe to Use|  | 
+3.|Safe to Use|  | 
 | |Accuracy|  | 
 | |Portability|  | 
 | |Use of Standard Parts|  | 
