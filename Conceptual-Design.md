@@ -89,30 +89,11 @@ Function| Mean1| Mean2| Mean3
 ## Conceptual designs
 
 ### Design 1
-color sorting machine
-
-![color sorter](https://user-images.githubusercontent.com/47315088/52955286-46691d80-33b2-11e9-9dda-667f6598207c.jpg)
-
-In the above design we will place the object in the funnel after which object will be sensed by IR sensor .
-Then object will be sorted based on color in the respective containers with the help of sliding mechanism.
 
 ### Design 2
 
-
-![xjdvy4kjqcgttcdls9nctf89](https://user-images.githubusercontent.com/47315088/52955680-47e71580-33b3-11e9-8895-e16178e875ee.jpg)
-
 ### Design 3
-
-![conveyor 2](https://user-images.githubusercontent.com/47315088/52959707-e166f500-33bc-11e9-825a-4ee287753d2c.jpg)
-The lego object will be placed inside the collector and on to the conveyor belt ,sensors are placed at the sides of the conveyor belt and the object are been sorted based on color and shapes and will be dropped in respective boxes.
-
 
 ### Design 4
 
-
-![new doc 2019-02-18 20 54 42](https://user-images.githubusercontent.com/47315088/52960868-b0d48a80-33bf-11e9-882f-b6b0392645e7.jpg)
-In the above design with the help of gravitational slide we will place the object on conveyor belt.
-Then the object will be placed on a platform which is placed under IR sensor.
-IR sensor will sense the object.
-After this pick and place hand will place the object according to color and shape.
 
