@@ -63,11 +63,11 @@ Design Idea No| Objective | Score given | Justification
 
 Design Idea No| Objective | Score given | Justification
 -|-|-|-|
-4.|Sorting|  | 
-| |Safety| 18 | 
-| |Accuracy| 16 | 
-| |Portability| -7 | 
-| |Rugged| 0 |
+4.|Sorting| 18 | 
+| |Safety| 16 | 
+| |Accuracy| -7 | 
+| |Portability| 0 | 
+| |Rugged| -5 |
 | |Automatic| 4|
 | |Affordable| 6 | 
 
