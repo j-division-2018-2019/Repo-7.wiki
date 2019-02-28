@@ -21,9 +21,9 @@ Portability| 6 |+| 0 |Datum |0
 Rugged| 5| + | - |Datum |-
 Automatic| 4 |+| + |Datum |+
 Affordable| 3 |--  | + |Datum|++ 
-+Score|37 | 15 | |Datum  | 26
--Score| 14| 5 | |Datum  | 12
-Total|51 | 10 | |Datum  | 14
++Score| | 37 |15 |Datum  | 26
+-Score| | 6 |5 |Datum  | 12
+Total| | 31 |10 |Datum  | 14
 
 
 ### The Best Concept selected is Design Idea 
@@ -33,7 +33,7 @@ Total|51 | 10 | |Datum  | 14
 Design Idea No 1| Objective | Score given | Justification
 -|-|-|-|
 1.|Sorting| 0 | Sorting is done efficiently by this design.
-| |Safety| -8 | This deign is more safer than design 3 as the machine is more rugged.
+| |Safety| 8 | This deign is more safer than design 3 as the machine is more rugged.
 | |Accuracy| 14 | 
 | |Portability| 6 | 
 | |Rugged | 5 | 
