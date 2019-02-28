@@ -32,34 +32,34 @@ Total|33 |28  | |Datum  | 32
 # Justification of PUGH Chart
 Design Idea No| Objective | Score given | Justification
 -|-|-|-|
-1.|Sorting| 9 | 
-| |Safety| 8 | Machine is completely covered. No moving part outside the machine case.
-| |Accuracy| 7 | 
+1.|Sorting| 18 | 
+| |Safety| -8 | Machine is completely covered. No moving part outside the machine case.
+| |Accuracy| 14 | 
 | |Portability| 6 | 
 | |Rugged | 5 | 
 | |Automatic | 4 | 
-| |Affordable | 3 | 
+| |Affordable | -6 | 
 
 
 Design Idea No| Objective | Score given | Justification
 -|-|-|-|
-2.|Sorting| 9 | 
+2.|Sorting| 18 | 
 | |Safety| 8 | 
-| |Accuracy| 7 | 
-| |Portability| 6 |
-| |Rugged| 5 |
+| |Accuracy| 0 | 
+| |Portability| 0 |
+| |Rugged| -5 |
 | |Automatic| 4 |
 | |Affordable| 3 | 
 
 Design Idea No| Objective | Score given | Justification
 -|-|-|-|
 3.|Sorting|  | 
-| |Safety|  | 
-| |Accuracy|  | 
-| |Portability|  | 
-| |Rugged|  |
-| |Automatic|  |
-| |Affordable|  | 
+| |Safety| datum | 
+| |Accuracy| datum | 
+| |Portability| datum | 
+| |Rugged| datum |
+| |Automatic| datum |
+| |Affordable| datum | 
 
 # Selected Design
 
