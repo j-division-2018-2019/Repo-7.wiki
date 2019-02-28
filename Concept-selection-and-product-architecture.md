@@ -1,22 +1,26 @@
 # Weights assigned to prioritized objectives
 Objectives| Weightage
 -|-|
-Safe to use| 9
-Accuracy| 8
-Portability| 7
-Use of Standard Parts| 4
-Affordable| 5
+Sorting| 9
+Safety|8
+Accuracy|7 
+Portability|6 
+Rugged|5
+Automatic|4
+Affordable|3 
 
 
 
 # PUGH Chart
 Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4
 -|-|-|-|-|-|
-Safe to use| 9 |  |  |  | 
-Accuracy| 8 |  | |  | 
-Portability| 7 |  |  |  | 
-Use of Standard Parts| 4 |  |  |  | 
-Affordability| 5 |  |  | | 
+Sorting| 9 |  |  |  | 
+Safety| 8 |  | |  | 
+Accuracy| 7 |  |  |  | 
+Portability| 6 |  |  |  | 
+Rugged| 5|  |  | |
+Automatic| 4 |  |  | |
+Affordable| 3 |  |  | | 
 +Score| |  | |  | 
 -Score| |  | |  | 
 Total| |  | |  | 
@@ -28,27 +32,33 @@ Total| |  | |  |
 # Justification of PUGH Chart
 Design Idea No| Objective | Score given | Justification
 -|-|-|-|
-1.|Safe to Use| 9 | Machine is completely covered. No moving part outside the machine case.
-| |Accuracy|  | 
-| |Portability|  | 
-| |Use of Standard Parts|  | 
-| |Affordable|  | 
+1.|Sorting| 9 | 
+| |Safety| 8 | Machine is completely covered. No moving part outside the machine case.
+| |Accuracy| 7 | 
+| |Portability| 6 | 
+| |Rugged | 5 | 
+| |Automatic | 4 | 
+| |Affordable | 3 | 
 
 
 Design Idea No| Objective | Score given | Justification
 -|-|-|-|
-2.|Safe to Use|  | 
-| |Accuracy|  | 
-| |Portability|  | 
-| |Use of Standard Parts|  |
-| |Affordable|  | 
+2.|Sorting| 9 | 
+| |Safety| 8 | 
+| |Accuracy| 7 | 
+| |Portability| 6 |
+| |Rugged| 5 |
+| |Automatic| 4 |
+| |Affordable| 3 | 
 
 Design Idea No| Objective | Score given | Justification
 -|-|-|-|
-3.|Safe to Use|  | 
+3.|Sorting|  | 
+| |Safety|  | 
 | |Accuracy|  | 
 | |Portability|  | 
-| |Use of Standard Parts|  | 
+| |Rugged|  |
+| |Automatic|  |
 | |Affordable|  | 
 
 # Selected Design
@@ -63,10 +73,10 @@ Sl.no| Sub System Name
 3|Notification
 
 ## Interaction Details:
-### Material interaction: Lego objects of different shapes and color
+### Material interaction: Lego objects of different size and color
 ### Energy interaction: Electrical energy, Heat energy
-### Data interaction: Shape and color to be sorted, Notification at the end of process
-### Spatial interaction: 
+### Data interaction: Size and color to be sorted, Notification at the end of process
+### Spatial interaction:
 
 Sub System 1 (Input)| | | 
 -|-|-|
@@ -76,7 +86,7 @@ Data interaction||
 Material interaction||
 Spatial interaction| |
 
-Sub System 2(Cutting)| | | 
+Sub System 2(Sorting)| | | 
 -|-|-|
 | |Sub System 1|Sub System 3
 Energy interaction||
