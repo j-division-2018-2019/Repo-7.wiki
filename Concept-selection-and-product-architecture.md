@@ -17,13 +17,13 @@ Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4
 Sorting| 9 | 0|0 |Datum|0
 Safety| 8 | + | +|Datum|++
 Accuracy| 7 |++|0|Datum|-
-Portability| 6 |+| 0 |Datum |0 
+Portability| 6 |-| 0 |Datum |0 
 Rugged| 5| + | - |Datum |-
 Automatic| 4 |+| + |Datum |+
 Affordable| 3 |--  | + |Datum|++ 
-+Score| | 37 |15 |Datum  | 26
--Score| | 6 |5 |Datum  | 12
-Total| | 31 |10 |Datum  | 14
++Score| | 31 |15 |Datum  | 26
+-Score| | 12 | 5|Datum  | 12
+Total| | 19 |10 |Datum  | 14
 
 
 ### The Best Concept selected is Design Idea 
@@ -34,8 +34,8 @@ Design Idea No 1| Objective | Score given | Justification
 -|-|-|-|
 1.|Sorting| 0 | Sorting is done efficiently by this design.
 | |Safety| 8 | This deign is more safer than design 3 as the machine is more rugged.
-| |Accuracy| 14 | 
-| |Portability| 6 | 
+| |Accuracy| 14 | This design is more accurate since many efficient and better mechanisms are used.
+| |Portability| -6 | 
 | |Rugged | 5 | 
 | |Automatic | 4 | 
 | |Affordable | -6 | 
