@@ -61,6 +61,16 @@ Design Idea No| Objective | Score given | Justification
 | |Automatic| datum |
 | |Affordable| datum | 
 
+Design Idea No| Objective | Score given | Justification
+-|-|-|-|
+4.|Sorting|  | 
+| |Safety| 18 | 
+| |Accuracy| 16 | 
+| |Portability| -7 | 
+| |Rugged| 0 |
+| |Automatic| 4|
+| |Affordable| 6 | 
+
 # Selected Design
 
 
