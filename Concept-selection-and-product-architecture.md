@@ -95,11 +95,7 @@ Energy interaction|0|0
 Data interaction|0|0
 Material interaction|1|0
 Spatial interaction|0 |0
-
-
-
-
-
+Explanation:-Here energy interaction is not taking place between storing and sorting, but there is material interaction between storing and sorting based on color and size.
 
 Sub System 2(Sorting based on color)| | | 
 -|-|-|
@@ -108,10 +104,7 @@ Energy interaction|0|1
 Data interaction|0|0
 Material interaction|1|1
 Spatial interaction|0|1
-
-
-
-
+Explanation:-There is energy interaction between sorting based on color and size,and there is material interaction and spatial interaction between sorting on basis of size and color.
 
 Sub System 3(sorting based on size)| | | 
 -|-|-|
@@ -120,7 +113,7 @@ Energy interaction|0|1
 Data interaction|0|0
 Material interaction|0|1
 Spatial interaction|0|1
-
+Explanation:-There is material interaction between storing and sorting and there is material and spatial interaction between sorting based on size and color.
 
 
 
