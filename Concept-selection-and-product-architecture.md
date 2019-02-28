@@ -14,16 +14,16 @@ Affordable|3
 # PUGH Chart
 Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4
 -|-|-|-|-|-|
-Sorting| 9 |  |  |  | 
-Safety| 8 |  | |  | 
-Accuracy| 7 |  |  |  | 
-Portability| 6 |  |  |  | 
-Rugged| 5|  |  | |
-Automatic| 4 |  |  | |
-Affordable| 3 |  |  | | 
-+Score| |  | |  | 
--Score| |  | |  | 
-Total| |  | |  | 
+Sorting| 9 | ++|++ |Datum|++ 
+Safety| 8 | - | +|Datum|++
+Accuracy| 7 |++|0|Datum|-
+Portability| 6 |+| 0 |Datum |0 
+Rugged| 5| + | - |Datum |-
+Automatic| 4 |+| + |Datum |+
+Affordable| 3 |--  | + |Datum|++ 
++Score|47 | 33 | |Datum  | 44
+-Score| 14| 5 | |Datum  | 12
+Total|33 |28  | |Datum  | 32
 
 
 ### The Best Concept selected is Design Idea 
