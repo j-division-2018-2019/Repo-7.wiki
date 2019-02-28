@@ -78,9 +78,9 @@ Design Idea No| Objective | Score given | Justification
 ## Identified Sub System List
 Sl.no| Sub System Name
 -|-|
-1| Input
-2| Sorting
-3|Notification
+1| storing
+2| Sorting based on colour
+3| Sorting based on size
 
 ## Interaction Details:
 ### Material interaction: Lego objects of different size and color
