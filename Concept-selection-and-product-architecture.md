@@ -15,15 +15,15 @@ Affordable|3
 Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4
 -|-|-|-|-|-|
 Sorting| 9 | 0|0 |Datum|0
-Safety| 8 | - | +|Datum|++
+Safety| 8 | + | +|Datum|++
 Accuracy| 7 |++|0|Datum|-
 Portability| 6 |+| 0 |Datum |0 
 Rugged| 5| + | - |Datum |-
 Automatic| 4 |+| + |Datum |+
 Affordable| 3 |--  | + |Datum|++ 
-+Score|29 | 15 | |Datum  | 26
++Score|37 | 15 | |Datum  | 26
 -Score| 14| 5 | |Datum  | 12
-Total|15 | 10 | |Datum  | 14
+Total|51 | 10 | |Datum  | 14
 
 
 ### The Best Concept selected is Design Idea 
@@ -32,8 +32,8 @@ Total|15 | 10 | |Datum  | 14
 # Justification of PUGH Chart
 Design Idea No 1| Objective | Score given | Justification
 -|-|-|-|
-1.|Sorting| 0 | 
-| |Safety| -8 | 
+1.|Sorting| 0 | Sorting is done efficiently by this design.
+| |Safety| -8 | This deign is more safer than design 3 as the machine is more rugged.
 | |Accuracy| 14 | 
 | |Portability| 6 | 
 | |Rugged | 5 | 
