@@ -88,26 +88,40 @@ Sl.no| Sub System Name
 ### Data interaction: Size and color to be sorted, Notification at the end of process
 ### Spatial interaction:
 
-Sub System 1 (Input)| | | 
+Sub System 1 (Storing)| | | 
 -|-|-|
 | |Sub System 2|Sub System 3
-Energy interaction||
-Data interaction||
-Material interaction||
-Spatial interaction| |
+Energy interaction|0|0
+Data interaction|0|0
+Material interaction|1|0
+Spatial interaction|0 |0
 
-Sub System 2(Sorting)| | | 
+
+
+
+
+
+Sub System 2(Sorting based on color)| | | 
 -|-|-|
 | |Sub System 1|Sub System 3
-Energy interaction||
-Data interaction||
-Material interaction||
-Spatial interaction| |
+Energy interaction|0|1
+Data interaction|0|0
+Material interaction|1|1
+Spatial interaction|0|1
 
-Sub System 3(Notification)| | | 
+
+
+
+
+Sub System 3(sorting based on size)| | | 
 -|-|-|
 | |Sub System 1|Sub System 2
-Energy interaction||
-Data interaction||
-Material interaction||
-Spatial interaction| |
+Energy interaction|0|1
+Data interaction|0|0
+Material interaction|0|1
+Spatial interaction|0|1
+
+
+
+
+
