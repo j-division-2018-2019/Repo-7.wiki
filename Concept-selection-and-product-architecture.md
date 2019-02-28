@@ -53,7 +53,7 @@ Design Idea No| Objective | Score given | Justification
 
 Design Idea No| Objective | Score given | Justification
 -|-|-|-|
-3.|Sorting|  | 
+3.|Sorting| datum | 
 | |Safety| datum | 
 | |Accuracy| datum | 
 | |Portability| datum | 
