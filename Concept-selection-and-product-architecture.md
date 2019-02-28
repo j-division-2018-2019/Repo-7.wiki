@@ -14,26 +14,26 @@ Affordable|3
 # PUGH Chart
 Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4
 -|-|-|-|-|-|
-Sorting| 9 | ++|++ |Datum|++ 
+Sorting| 9 | 0|0 |Datum|0
 Safety| 8 | - | +|Datum|++
 Accuracy| 7 |++|0|Datum|-
 Portability| 6 |+| 0 |Datum |0 
 Rugged| 5| + | - |Datum |-
 Automatic| 4 |+| + |Datum |+
 Affordable| 3 |--  | + |Datum|++ 
-+Score|47 | 33 | |Datum  | 44
++Score|29 | 15 | |Datum  | 26
 -Score| 14| 5 | |Datum  | 12
-Total|33 |28  | |Datum  | 32
+Total|15 | 10 | |Datum  | 14
 
 
 ### The Best Concept selected is Design Idea 
 
 
 # Justification of PUGH Chart
-Design Idea No| Objective | Score given | Justification
+Design Idea No 1| Objective | Score given | Justification
 -|-|-|-|
-1.|Sorting| 18 | 
-| |Safety| -8 | Machine is completely covered. No moving part outside the machine case.
+1.|Sorting| 0 | 
+| |Safety| -8 | 
 | |Accuracy| 14 | 
 | |Portability| 6 | 
 | |Rugged | 5 | 
@@ -41,9 +41,9 @@ Design Idea No| Objective | Score given | Justification
 | |Affordable | -6 | 
 
 
-Design Idea No| Objective | Score given | Justification
+Design Idea No 2| Objective | Score given | Justification
 -|-|-|-|
-2.|Sorting| 18 | 
+2.|Sorting| 0 | 
 | |Safety| 8 | 
 | |Accuracy| 0 | 
 | |Portability| 0 |
@@ -63,7 +63,7 @@ Design Idea No| Objective | Score given | Justification
 
 Design Idea No| Objective | Score given | Justification
 -|-|-|-|
-4.|Sorting| 18 | 
+4.|Sorting| 0 | 
 | |Safety| 16 | 
 | |Accuracy| -7 | 
 | |Portability| 0 | 
