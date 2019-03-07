@@ -88,7 +88,7 @@ Sl.no| Sub System Name
 ### Data interaction: Size and color to be sorted, Notification at the end of process
 ### Spatial interaction:
 
-Sub System 1 (Storing)| | | 
+Sub System 1 (feeding system)| | | 
 -|-|-|
 | |Sub System 2|Sub System 3
 Energy interaction|0|0
@@ -97,7 +97,7 @@ Material interaction|1|0
 Spatial interaction|0 |0
 Explanation:-Here energy interaction is not taking place between storing and sorting, but there is material interaction between storing and sorting based on color and size.
 
-Sub System 2(Sorting based on color)| | | 
+Sub System 2(sorting system)| | | 
 -|-|-|
 | |Sub System 1|Sub System 3
 Energy interaction|0|1
@@ -106,7 +106,7 @@ Material interaction|1|1
 Spatial interaction|0|1
 Explanation:-There is energy interaction between sorting based on color and size,and there is material interaction and spatial interaction between sorting on basis of size and color.
 
-Sub System 3(sorting based on size)| | | 
+Sub System 3(dispensing system)| | | 
 -|-|-|
 | |Sub System 1|Sub System 2
 Energy interaction|0|1
