@@ -89,11 +89,12 @@ Function| Mean1| Mean2| Mean3
 ## Conceptual designs
 
 ### Design 1
+![New Doc 2019-03-07 11 27 26_1](https://user-images.githubusercontent.com/47315088/54082227-115c4500-4338-11e9-8d25-ee01774cdfb2.jpg)
 
 ### Design 2
-
+![arm](https://user-images.githubusercontent.com/47315088/54082253-613b0c00-4338-11e9-8de5-5342400fb243.jpg)
 ### Design 3
-
+![rotate](https://user-images.githubusercontent.com/47315088/54082254-65ffc000-4338-11e9-8681-d3335ee9ca5a.jpg)
 ### Design 4
 
-
+![slide](https://user-images.githubusercontent.com/47315088/54082260-6ef09180-4338-11e9-823c-3285194c60a4.jpg)
