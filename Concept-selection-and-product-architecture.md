@@ -95,7 +95,7 @@ Energy interaction|0|0
 Data interaction|0|0
 Material interaction|1|0
 Spatial interaction|0 |0
-Explanation:-Here energy interaction is not taking place between storing and sorting, but there is material interaction between storing and sorting based on color and size.
+Explanation:-Here energy interaction is not taking place between storing/feeding the lego objects and sorting, but there is material interaction between storing and sorting based on color and size.
 
 Sub System 2(sorting system)| | | 
 -|-|-|
@@ -113,7 +113,7 @@ Energy interaction|0|1
 Data interaction|0|0
 Material interaction|0|1
 Spatial interaction|0|1
-Explanation:-There is material interaction between storing and sorting and there is material and spatial interaction between sorting based on size and color.
+Explanation:-There is material interaction between storing/Feeding and sorting and there is material and spatial interaction between sorting based on size and color.
 
 
 
