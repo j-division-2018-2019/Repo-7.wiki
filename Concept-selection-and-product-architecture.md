@@ -79,8 +79,8 @@ Design Idea No| Objective | Score given | Justification
 Sl.no| Sub System Name
 -|-|
 1| Feeding System
-2| Sorting System
-3| Dispensing System
+2| Color Sorting System
+3| Size sorting and Dispensing System
 
 ## Interaction Details:
 ### Material interaction: Lego objects of different size and color
@@ -97,7 +97,7 @@ Material interaction|1|0
 Spatial interaction|0 |0
 Explanation:-Here energy interaction is not taking place between storing/feeding the lego objects and sorting, but there is material interaction between storing and sorting based on color and size.
 
-Sub System 2(sorting system)| | | 
+Sub System 2(Color sorting system)| | | 
 -|-|-|
 | |Sub System 1|Sub System 3
 Energy interaction|0|1
@@ -106,7 +106,7 @@ Material interaction|1|1
 Spatial interaction|0|1
 Explanation:-There is energy interaction between sorting based on color and size,and there is material interaction and spatial interaction between sorting on basis of size and color.
 
-Sub System 3(dispensing system)| | | 
+Sub System 3(Size sorting and dispensing system)| | | 
 -|-|-|
 | |Sub System 1|Sub System 2
 Energy interaction|0|1
