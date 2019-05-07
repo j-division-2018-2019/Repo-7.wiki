@@ -2,5 +2,9 @@
 ## Fabrication Plan
 We used acrylic sheets for the conveyor stands and black elastic band as our belt material.A color sensor is placed at a particular point of the conveyor where in the lego objects fall and if the object is red in color the color sensor actuates the motor in anti-clockwise direction and if the object is green the color sensor actuates the motor in clockwise direction.
 ## Interaction Aspects
-The object 
+There is material interaction between subsystem 1 and subsystem 2 as the object is placed in the subsystem 2 with the help of the rack and pinion mechanism of subsystem 1.The objects slide through the sliders to fall in there respective sized containers.
+## Build subsystem image
+
+## Code
 ![Screenshot (10)](https://user-images.githubusercontent.com/47315088/57274570-4d522300-70b9-11e9-9f85-6a610343100e.png)
+![Screenshot (11)](https://user-images.githubusercontent.com/47315088/57274572-4f1be680-70b9-11e9-835e-630a92075c9b.png)
