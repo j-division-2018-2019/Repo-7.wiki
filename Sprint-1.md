@@ -4,7 +4,7 @@ We use Foam Boards to build a feeder container where in the lego objects are bei
 ## Interaction Aspects
 There is material interaction between subsystem 1 and subsystem 2 as the object is placed in the subsystem 2 with the help of the rack and pinion mechanism of subsystem 1
 ## Built subsystem image
-![Screenshot_2019-05-07-11-06-58-824_com miui gallery](https://user-images.githubusercontent.com/47315088/57274305-8211aa80-70b8-11e9-900c-817abd84ac9e.png)
+![Screenshot_2019-05-07-11-06-58-824_com miui gallery](https://user-images.githubusercontent.com/47315088/57276948-9a85c300-70c0-11e9-8828-382bc5b92be8.png)
 ## Code
 ![Screenshot (9)](https://user-images.githubusercontent.com/47315088/57274566-4a573280-70b9-11e9-8f14-a096f5701ec9.png)
 
