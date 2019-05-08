@@ -26,8 +26,8 @@ Steps | User Actions | System Behaviour|
 -|-|-|
 1.|Place Lego object| |
 2.| |Receive Lego object
-3.|Input Shape and Color|
-4.| |Accept Shape and Color
+3.|Input Size and Color|
+4.| |Accept Size and Color
 5.| |Sense the Lego object|
 
 **SORTING LEGO OBJECTS**
