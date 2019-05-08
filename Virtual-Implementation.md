@@ -4,6 +4,7 @@
 ## Flow Chart
 ![Screenshot (7)](https://user-images.githubusercontent.com/47315088/57276848-5e526280-70c0-11e9-9b3f-cf05b3be64a9.png)
 ## Bill of Material
+![New Doc 2019-05-08 09 49 27_1](https://user-images.githubusercontent.com/47315088/57350111-5ce57080-717a-11e9-8f20-338cabe85c9f.jpg)
 ## Circuit Diagram
 ![Screenshot (13)](https://user-images.githubusercontent.com/47315088/57276563-a1f89c80-70bf-11e9-9dca-1919b90f4882.png)
 ## Working Model
@@ -14,6 +15,7 @@
 ## Flow Chart
 ![IMG_20190310_203755](https://user-images.githubusercontent.com/47315088/57277169-33b4d980-70c1-11e9-9aa9-372b8ffe20c8.jpg)
 ## Bill of Material
+![New Doc 2019-05-08 09 49 27_1](https://user-images.githubusercontent.com/47315088/57350111-5ce57080-717a-11e9-8f20-338cabe85c9f.jpg)
 ## Circuit Diagram
 ![Screenshot (15)](https://user-images.githubusercontent.com/47315088/57277268-71196700-70c1-11e9-973b-5516eb2d5317.png)
 ## Working Model
@@ -25,5 +27,6 @@
 ## Flow Chart
 ![IMG_20190310_203657](https://user-images.githubusercontent.com/47315088/57277175-36173380-70c1-11e9-8bc6-2e0b42ef7ae7.jpg)
 ## Bill of Material
+![New Doc 2019-05-08 09 49 27_1](https://user-images.githubusercontent.com/47315088/57350111-5ce57080-717a-11e9-8f20-338cabe85c9f.jpg)
 ## Working Model
 ![IMG_20190503_165635](https://user-images.githubusercontent.com/47315088/57277395-b178e500-70c1-11e9-80b3-ae4afe913f5a.jpg)
