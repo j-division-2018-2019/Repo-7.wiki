@@ -37,7 +37,7 @@ Steps|User Actions| System Behavior
 1.| |Place Lego object in front of IR sensor.
 2.| |Sense the Lego Object.
 3.| |Start the conveyor belt.
-4.| |Sort and Drop the Lego objects based on shape and color in the respective containers.
+4.| |Sort and Drop the Lego objects based on size and color in the respective containers.
 
 
 **NOTIFICATION**
@@ -46,7 +46,7 @@ Steps|User Actions| System Behavior
 Steps|User Actions|System Behavior
 -|-|-|
 1.| |Notify the process of completion.
-2.| |Collect the Lego based on shapes and color |
+2.| |Collect the Lego based on size and color |
 
 
 
