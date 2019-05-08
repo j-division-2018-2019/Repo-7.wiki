@@ -10,5 +10,6 @@
 # Circuit Connections
 ![IMG_20190310_180046](https://user-images.githubusercontent.com/47315088/57273469-8f796580-70b5-11e9-8560-673863a1f154.jpg)
 # Bill of Material
+![New Doc 2019-05-08 09 49 27_1](https://user-images.githubusercontent.com/47315088/57350111-5ce57080-717a-11e9-8f20-338cabe85c9f.jpg)
 # Working Model
 ![IMG_20190418_140230](https://user-images.githubusercontent.com/47315088/57273738-92c12100-70b6-11e9-9185-c1ad04aec646.jpg)
